@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sand: #E9E2D3;
+  --color-charcoal: #252923;
+  --color-ivory: #F6F2E9;
+  --color-olive: #777B63;
+  --color-terracotta: #A65E3C;
+  --color-stone: #D4CCBD;
+  --color-muted: #77776D;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #E9E2D3;
+    color: #252923;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #A65E3C;
+  }
+}
+
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 34s linear infinite;
+}
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@layer components {
+  /* Editorial hairlines and crisp restrained radii */
+  .editorial-panel {
+    background-color: #F6F2E9;
+    border: 1px solid #D4CCBD;
+    border-radius: 3px;
+  }
+
+  .editorial-panel-sand {
+    background-color: #E9E2D3;
+    border: 1px solid #D4CCBD;
+    border-radius: 3px;
+  }
+
+  .editorial-panel-dark {
+    background-color: #252923;
+    color: #F6F2E9;
+    border: 1px solid #393E36;
+    border-radius: 3px;
+  }
+
+  .btn-primary {
+    background-color: #A65E3C;
+    color: #F6F2E9;
+    border: 1px solid #A65E3C;
+    border-radius: 3px;
+    font-weight: 600;
+    transition: background-color 150ms ease, border-color 150ms ease;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background-color: #8E4E30;
+    border-color: #8E4E30;
+  }
+  .btn-primary:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  .btn-secondary {
+    background-color: transparent;
+    color: #252923;
+    border: 1px solid #252923;
+    border-radius: 3px;
+    font-weight: 600;
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+  .btn-secondary:hover:not(:disabled) {
+    background-color: #252923;
+    color: #F6F2E9;
+  }
+
+  .btn-ghost {
+    background-color: transparent;
+    color: #252923;
+    border: 1px solid #D4CCBD;
+    border-radius: 3px;
+    font-weight: 500;
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+  .btn-ghost:hover:not(:disabled) {
+    border-color: #252923;
+    background-color: #E9E2D3;
+  }
+
+  .input-editorial {
+    width: 100%;
+    background-color: #F6F2E9;
+    border: 1px solid #D4CCBD;
+    border-radius: 3px;
+    padding: 0.625rem 0.75rem;
+    font-size: 0.9375rem;
+    color: #252923;
+  }
+  .input-editorial:focus {
+    outline: none;
+    border-color: #A65E3C;
+  }
+}

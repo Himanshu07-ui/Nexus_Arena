@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+server/.env
+server/storage/pgdata/
+server/storage/private/evidence/*
+!server/storage/private/evidence/.gitkeep
+*.log
+.DS_Store

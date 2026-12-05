@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#252923"/>
+  <rect x="44" y="44" width="1112" height="587" stroke="#D4CCBD" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Clash Squad Symmetrical Lanes -->
+  <rect x="210" y="135" width="780" height="370" stroke="#777B63" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="455" y="220" width="290" height="200" stroke="#A65E3C" stroke-width="2"/>
+  <line x1="210" y1="320" x2="990" y2="320" stroke="#D4CCBD" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <line x1="600" y1="135" x2="600" y2="505" stroke="#D4CCBD" stroke-opacity="0.25" stroke-width="1.5"/>
+  <polygon points="310,275 345,320 310,365 275,320" stroke="#E9E2D3" stroke-width="2"/>
+  <polygon points="890,275 925,320 890,365 855,320" stroke="#A65E3C" stroke-width="2"/>
+  <rect x="76" y="76" width="212" height="34" fill="#A65E3C"/>
+  <text x="92" y="98" fill="#F6F2E9" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="2">CLASH SQUAD &amp; BR SERIES</text>
+  <text x="76" y="575" fill="#E9E2D3" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Free Fire</text>
+  <text x="76" y="606" fill="#D4CCBD" font-family="system-ui, -apple-system, sans-serif" font-size="16" letter-spacing="0.5">GARENA · 4V4 CLASH SQUAD &amp; 48-PLAYER BATTLE ROYALE</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#252923"/>
+  <rect x="44" y="44" width="1112" height="587" stroke="#777B63" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Tactical Football Pitch Geometry -->
+  <line x1="600" y1="44" x2="600" y2="631" stroke="#D4CCBD" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="600" cy="337.5" r="108" stroke="#D4CCBD" stroke-opacity="0.32" stroke-width="1.5"/>
+  <circle cx="600" cy="337.5" r="5" fill="#A65E3C"/>
+  <rect x="44" y="180" width="165" height="315" stroke="#D4CCBD" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="44" y="255" width="68" height="165" stroke="#D4CCBD" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="991" y="180" width="165" height="315" stroke="#D4CCBD" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="1088" y="255" width="68" height="165" stroke="#D4CCBD" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Tactical passing vectors -->
+  <path d="M235 440 L495 275 L730 375 L965 215" stroke="#A65E3C" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <circle cx="235" cy="440" r="9" fill="#E9E2D3"/>
+  <circle cx="495" cy="275" r="9" fill="#E9E2D3"/>
+  <circle cx="730" cy="375" r="9" fill="#E9E2D3"/>
+  <circle cx="965" cy="215" r="11" fill="#A65E3C"/>
+  <!-- Editorial Plate Corner Marker -->
+  <rect x="76" y="76" width="168" height="34" fill="#A65E3C"/>
+  <text x="92" y="98" fill="#F6F2E9" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="2">1V1 TACTICAL CIRCUIT</text>
+  <text x="76" y="575" fill="#E9E2D3" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="700" letter-spacing="-1">eFootball</text>
+  <text x="76" y="606" fill="#D4CCBD" font-family="system-ui, -apple-system, sans-serif" font-size="16" letter-spacing="0.5">KONAMI · 10-MINUTE MATCH · KNOCKOUT &amp; LEAGUE PLAY</text>
+</svg>
